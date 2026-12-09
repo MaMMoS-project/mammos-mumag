@@ -1,5 +1,12 @@
 # mammos-mumag
 
+> [!CAUTION]
+> The micromagnetic simulation software `mammos-mumag` was replaced
+> by [`tommos`](https://github.com/MaMMoS-project/tommos) and its Ubermag
+> adapter [`tommos-adapter`](https://github.com/MaMMoS-project/tommos-adapter).
+>
+> Please refer to the [MaMMoS documentation](https://mammos-project.github.io/mammos/).
+
 `mammos-mumag` is a finite-element micromagnetic simulation tool capable of simulating hysteresis loops of magnetic materials with multiple grains, developed and maintained by Thomas Schrefl at Zentrum für Modellierung und Simulation, Universität für Weiterbildung Krems.
 
 This package allows users to use the library `mammos_mumag` in Python and includes some useful scripts for the use and development of `mammos-mumag`. On way to install the package would be to execute `pip install .`, but we recommend using [pixi](https://prefix.dev).
