@@ -1,7 +1,9 @@
 # mammos-mumag
 
 > [!CAUTION]
-> The micromagnetic simulation software `mammos-mumag` was replaced
+> **This repository is archived and no longer maintained.**
+> 
+> The micromagnetic simulation software `mammos-mumag` has been superseded 
 > by [`tommos`](https://github.com/MaMMoS-project/tommos) and its Ubermag
 > adapter [`tommos-adapter`](https://github.com/MaMMoS-project/tommos-adapter).
 >
